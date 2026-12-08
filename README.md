@@ -7,8 +7,7 @@
 
 ## 🖼️ Website Preview
 
-![Event AI Website Preview](<img width="990" height="623" alt="Screenshot 2026-12-08 211702" src="https://github.com/user-attachments/assets/e7bff37b-c394-4f0b-827a-09840bf5a273" />
-)  
+<img width="990" height="623" alt="Screenshot 2026-12-08 211702" src="https://github.com/user-attachments/assets/e7bff37b-c394-4f0b-827a-827a-827a-827a-827a-827a-827a" />
 *Preview of the Event AI web interface showcasing event planning, service comparisons, and plan options.*
 
 ---
